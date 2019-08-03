@@ -1,5 +1,3 @@
-<h1>Getting Started</h1>
-
 <h2>CDN</h2>
 To download CSS Extended, use our personal Content Delivery Network (CDN).
 Simply add this to your project files:
