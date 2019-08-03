@@ -22,7 +22,7 @@ https://discord.gg/hEEjukP
 <li><a href="https://github.com/css-extended/CSS-Extended/wiki/Helpers">Helpers</a></li>
 <li><a href="https://github.com/css-extended/CSS-Extended/wiki/Alerts">Alerts</a></li>
 <li><a href="https://github.com/css-extended/CSS-Extended/wiki/Buttons">Buttons</a></li>
-<li><a href="#">Form Groups</a></li>
+<li><a href="https://github.com/css-extended/CSS-Extended/wiki/Form-Group">Form Groups</a></li>
 <li><a href="#">Breadcrumb</a></li>
 <li><a href="#">Navbar</a></li>
 <li><a href="#">List Groups</a></li>
