@@ -1,4 +1,3 @@
-<h1>Grid System</h1>
 The CSS Extended grid system is built with flexbox and is 100% responsive.
 New to flexbox? Check this tutorial out <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">https://css-tricks.com/snippets/css/a-guide-to-flexbox/</a>.
 
