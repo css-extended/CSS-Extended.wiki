@@ -9,7 +9,12 @@ The creators of CSS Extended is Emil and Brunph.
 .. and we are searching for more people to join us, email us at info@cssextended.com.
 
 <h3>Where can I get help with CSS Extended?</h3>
-Our community members are very helpful. Talk to us via Discord: https://discord.gg/hEEjukP
+Our community members are very helpful. Talk to us via Discord: https://discord.gg/hEEjukP.
+
+<h3>Contact Us</h3>
+https://cssextended.com/
+info@cssextended.com
+https://discord.gg/hEEjukP
 
 <h3>Get Started</h3>
 <li><a href="#">Installation</a></li>
