@@ -13,3 +13,6 @@
 <a href="">Breadcrumb</a>
 <a href="">Navbar</a>
 <a href="">List Groups</a>
+
+***
+Discord: <a href="https://discord.gg/hEEjukP">https://discord.gg/hEEjukP</a>
