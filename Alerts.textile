@@ -1,0 +1,24 @@
+<h1>Alerts</h1>
+To convert a div to a alert then add the class "alert" following with two "--" and then the alert type. You can also add a alert title, to do this just add a div with the class "alert-title" inside of the "alert" div.
+
+<h3>Available Alert Types</h3> 
+<li>alert--normal</li>
+<li>alert--warning</li>
+<li>alert--success</li>
+<li>alert--info</li>
+<li>alert--grey</li>
+<li>alert--dark</li>
+<br>
+<b>Example of a Warning Alert without a Alert Title:</b>
+<img src="https://emildeveloping.com/screenshots/supranaturalism-untotalled-rashidov.png">
+<br>
+<b>Example of a Normal Alert with a Alert Title:</b>
+<img src="https://emildeveloping.com/screenshots/prebachelor-pseudobrachium-delbert.png">
+
+<h2>Preview of all Alerts</h2>
+<img src="https://emildeveloping.com/screenshots/accusatival-adjudging-commonable.png">
+<img src="https://emildeveloping.com/screenshots/bastion-toots-trapanned%20%283%29.png">
+<img src="https://emildeveloping.com/screenshots/lactalbumin-melamed-peru.png">
+<img src="https://emildeveloping.com/screenshots/unverified-resummons-quant.png">
+<img src="https://emildeveloping.com/screenshots/sunburn-hiragana-housemastership.png">
+<img src="https://emildeveloping.com/screenshots/chattiest-symbolise-thesaurismosis.png">
