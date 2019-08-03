@@ -1,7 +1,7 @@
 <h1>Helpers</h1>
 No need for CSS when adding borders, padding, margin, text colors or background colors. We have made it easier for you.
 
-<h2>Available Text & Background Colors</h2>
+<h2>Available Text, Background, Border & Button Colors</h2>
 <li>White</li>
 <li>Yellow</li>
 <li>Orange</li>
@@ -11,5 +11,77 @@ No need for CSS when adding borders, padding, margin, text colors or background 
 <li>Cyan</li>
 <li>Green</li>
 <li>Dark Green</li>
+<li>Brown</li>
+<li>Grey</li>
+<li>Black</li>
 
 <h2>Text Colors</h2>
+To add a text color to a element simply add the class "text-(color)".
+```html
+<div class="text-white">Hello there</div>
+```
+
+<h2>Background Colors</h2>
+To add a background color to a element simply add the class "bg-(color)".
+```html
+<div class="text-white bg-black">Hello there</div>
+```
+
+<h2>Text Sizes</h2>
+<li>h1 = 3rem</li>
+<li>h2 = 2.5rem</li>
+<li>h3 = 2rem</li>
+<li>h4 = 1.5rem</li>
+<li>h5 = 1rem</li>
+<li>h6 = 0.5rem</li>
+
+<h2>Borders</h2>
+To add a border to a element simply add the class "border--(color)".
+```html
+<div class="text-white bg-black border--red">Hello there</div>
+```
+
+<h2>Margin</h2>
+To add margin to a element simply add the class "mr-(1-10,auto)". You can also add left, right, top, bottom after mr-(1-10) to change where the margin should be applied, but this is not required.
+```html
+<div class="text-white bg-black border--red mr-1--left">Hello there</div>
+```
+
+<h2>Padding</h2>
+To add padding to a element simply add the class "pd-(1-10)". You can also add left, right, top, bottom after pd-(1-10) to change where the padding should be applied, but this is not required.
+```html
+<div class="text-white bg-black border--red mr-1--left pd-1">Hello there</div>
+```
+
+<h2>Float</h2>
+To add float to a element simply add the class "float-(right, left, none)".
+```html
+<div class="text-white bg-black border--red mr-1--left pd-1 float-left">Hello there</div>
+```
+
+<h2>Sizing</h2>
+To change size of a element simply add the class "width-(10, 20, 30, 40, 50, 60, 70, 80, 90, 100)".
+```html
+<div class="text-white bg-black border--red mr-1--left pd-1 float-left width-100">Hello there</div>
+```
+
+<h2>Text Align</h2>
+To change align of a text element simply add the class "text-(right, left, center)".
+```html
+<div class="text-white bg-black border--red mr-1--left pd-1 float-left text-center">Hello there</div>
+```
+
+<h2>Radius</h2>
+To set a radius on a element add the class "radius-(3,5,10,15,20)".
+```html
+<div class="text-white bg-black border--red mr-1--left pd-1 float-left text-center radius-5">Hello there</div>
+```
+
+<h2>Display</h2>
+To change display style on a element add the class "display-(block, inline-block, inline, flex, table, table-row, table-cell)".
+```html
+<div class="text-white bg-black border--red mr-1--left pd-1 float-left text-center radius-5 display-block">Hello there</div>
+```
+
+<h3>Result with all the helpers together</h3>
+<img src="https://emildeveloping.com/screenshots/archconfraternity-catenane-uneducable.png">
