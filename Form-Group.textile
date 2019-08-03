@@ -1,0 +1,64 @@
+<h1>Form Groups, Inputs & Textareas</h1>
+A form needs the div "form-control-group" to work as usual. You can also add a label element, make sure the is before the "form-control-group" div. All inputs are aswell using the class "csse-form".
+
+To add a input/textarea addon, add a to the input with the class "input-before/after-group". To add a textarea addon to a textarea you do the same way. But you replace "input" with "textarea" in the class name. 
+
+<h3>Example Code Snippet (Without Addon)</h3>
+<img src="https://emildeveloping.com/screenshots/freightless-galatine-gavelkind.png">
+```html
+   <label for="exampleInput">Test Input</label>
+     <div class="form-control-group">
+        <input type="text" id="exampleInput" class="csse-form" placeholder="css-e" />
+     </div>
+   </label>
+```
+
+<h3>Example Code Snippet (With Addon)</h3>
+<img src="https://emildeveloping.com/screenshots/foldable-fomenter-howeer.png">
+```html
+    <label for="exampleInput">Test Input</label>
+    <div class="form-control-group">
+        <span class="input-before-group">https://github.com/</span>
+        <input type="text" id="exampleInput" class="csse-form" placeholder="css-e" />
+        <span class="input-after-group">/issues</span>
+    </div>
+```
+
+<h3>Example Code Snippet of Select Element</h3>
+<img src="https://emildeveloping.com/screenshots/unhumorous-unshingled-preggers.png">
+```html
+    <label for="exampleSelect">Test Select</label>
+    <div class="form-control-group">
+        <select multiple id="exampleSelect" class="csse-form">
+        <option>Option1</option>
+        <option>Option2</option>
+        <option>Option3</option>
+        <option>Option4</option>
+        <option>Option5</option>
+        <option>Option6</option>
+        <option>Option7</option>
+        <option>Option8</option>
+        <option>Option9</option>
+        <option>Option10</option>
+        </select>
+    </div>
+```
+
+<h3>Example of Textarea (Without Addon)</h3>
+<img src="https://emildeveloping.com/screenshots/uncobbled-varsity-veneto.png">
+```html
+    <label for="exampleTextarea">Test Textarea</label>
+    <div class="form-control-group">
+        <textarea type="text" id="exampleTextarea" class="csse-form" placeholder="Test Textarea"></textarea>
+    </div>
+```
+
+<h3>Example of Textarea (With Addon)</h3>
+<img src="https://emildeveloping.com/screenshots/cleromancy-compromiser-tad.png">
+```html
+    <label for="exampleTextarea">Test Textarea</label>
+    <div class="form-control-group">
+        <span class="textarea-before-group">Hello there my name is</span>
+        <textarea type="text" id="exampleTextarea" class="csse-form" placeholder="Test Textarea"></textarea>
+    </div>
+```
