@@ -1,4 +1,3 @@
-<h1>Buttons</h1>
 To add a button, add the class "button--(color)" to a button element. To add a outline, add --outline after color in the class.
 
 <h3>Example Code Snippet</h3>
