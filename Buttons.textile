@@ -1,0 +1,28 @@
+<h1>Buttons</h1>
+To add a button, add the class "button--(color)" to a button element. To add a outline, add --outline after color in the class.
+
+<h3>Available Button Styles:</h3>
+<li>button--normal</li>
+<li>button--warning</li>
+<li>button--success</li>
+<li>button--info</li>
+<li>button--grey</li>
+<li>button--dark</li>
+<br>
+<b>Example of a Blue Button:</b>
+<img src="https://emildeveloping.com/screenshots/prebachelor-pseudobrachium-delbert%20%282%29.png">
+
+<b>Example of a Blue Button with Outline:</b>
+<img src="https://emildeveloping.com/screenshots/noncounterfeit-nonperversive-outdoors.png">
+
+<h2>Preview of all Buttons</h2>
+<img src="">
+<img src="">
+<img src="">
+<img src="">
+<img src="">
+<img src="">
+<img src="">
+<img src="">
+<img src="">
+<img src="">
