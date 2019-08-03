@@ -1,0 +1,27 @@
+The list groups are acting like normal navbars but they have a diffrent look and the **nav** element is not required for it to work.
+The list groups only has 2 elements: **ul** and **li**.
+The list groups also only have 2 color themes as the navbar, dark theme and light theme.
+
+The **li** elements is required to have the class "list-object" to work.
+If you want to have a cool hover effect on the **li** object simply add -action after list-object.
+And to make the **li** or page active, add the class "active" to the specified **li** element.
+
+**Example Code Snippet (Light Theme)**
+<img src="https://emildeveloping.com/screenshots/successfully-sug-function.png">
+```html
+    <ul class="list-light">
+        <li class="list-object-action">Test</li>
+        <li class="list-object-action">Test</li>
+        <li class="list-object-action active">Test</li>
+    </ul>
+```
+
+**Example Code Snippet (Dark Theme)**
+<img src="https://emildeveloping.com/screenshots/mantua-magi-nondilation.png">
+```html
+    <ul class="list-dark">
+        <li class="list-object-action">Test</li>
+        <li class="list-object-action">Test</li>
+        <li class="list-object-action active">Test</li>
+    </ul>
+```
