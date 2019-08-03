@@ -1,4 +1,3 @@
-<h1>Helpers</h1>
 No need for CSS when adding borders, padding, margin, text colors or background colors. We have made it easier for you.
 
 <h2>Available Text, Background, Border & Button Colors</h2>
