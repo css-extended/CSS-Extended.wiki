@@ -1,4 +1,3 @@
-<h1>Alerts</h1>
 To convert a div to a alert then add the class "alert" following with two "--" and then the alert type. You can also add a alert title, to do this just add a div with the class "alert-title" inside of the "alert" div.
 
 <h3>Example Code Snippet</h3>
