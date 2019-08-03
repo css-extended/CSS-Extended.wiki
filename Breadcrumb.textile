@@ -1,6 +1,6 @@
 Breadcrumbs tells the page location.
-To create a breadcrumb just make a <nav> with the class "breadcrumb" and inside the nav create a ul with the class "breadcrumb".
-Inside the ul add li elements with the class "breadcrumb-object", and if the page is active then add the class "active".
+To create a breadcrumb just make a **nav** with the class "breadcrumb" and inside the **nav** create a **ul** with the class "breadcrumb".
+Inside the **ul** add **li** elements with the class "breadcrumb-object", and if the page is active then add the class "active".
 Simple as that!
 
 <h3>Example Code Snippet</h3>
