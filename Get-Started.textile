@@ -1,0 +1,157 @@
+<h1>Getting Started</h1>
+
+<h2>CDN</h2>
+To download CSS Extended, use our personal Content Delivery Network (CDN).
+Simply add this to your project files:
+```html
+<link rel="stylesheet" href="https://cdn.cssextended.com/1.0.0/cssextended_v_1.0.0.css" integrity="sha384-bw8RfVLB7O5bjuhpyl7hBxMOb6KiJwEw+zhla9D9T9gh9AVHw7Q1B8KHgB7qBFyu" crossorigin="anonymous">
+<script src="https://cssextended.com/cdn/1.0.0/cssextended_v_1.0.0.js" integrity="sha384-Ai8e7VybdEKiAHwu8xHKUjniDpFMNyEKTgwRRpPS+6WEstb9wqqkiFgqUrfzc9hi" crossorigin="anonymous"></script>
+```
+
+<h2>Starter Page</h2>
+Having problems getting started? Just copy of this pre-made starter page we created for you.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="https://cdn.cssextended.com/1.0.0/cssextended_v_1.0.0.css" integrity="sha384-bw8RfVLB7O5bjuhpyl7hBxMOb6KiJwEw+zhla9D9T9gh9AVHw7Q1B8KHgB7qBFyu" crossorigin="anonymous">
+    <script src="https://cssextended.com/cdn/1.0.0/cssextended_v_1.0.0.js" integrity="sha384-Ai8e7VybdEKiAHwu8xHKUjniDpFMNyEKTgwRRpPS+6WEstb9wqqkiFgqUrfzc9hi" crossorigin="anonymous"></script>
+    <title>CSS Extended</title>
+</head>
+<body>
+
+        <!-- Navbar -->
+        <nav class="navbar-light">
+                <span class="navbar-title">Navbar</span>
+                <button type="button" class="collapse-button" onclick="openCollapsedNav()"><i class="nav-icon-black"></i></button>
+                <ul>
+                    <div class="collapsed-nav" id="collapsed-nav">
+                      <li class="nav-object"><a href="#">Home</a></li>
+                      <li class="nav-object"><a href="#">Item</a></li>
+                      <li class="dropdown nav-object" onclick="dropdownContentShow()">Dropdown <i class="dropdown-arrow-down"></i>
+                          <div class="dropdown-content" id="dropdown">
+                             <a href="#">Dropdown</a>
+                             <a href="#">Dropdown</a>
+                             <div class="dropdown-line"></div>
+                             <a href="#">Dropdown</a>
+                            </div>
+                        </li> 
+                        <li class="nav-object"><a href="#">Item</a></li>
+                        </div>
+                    </ul>
+            </nav>
+        
+            <!-- Text Sizes -->
+            <h1>h1</h1>
+            <h2>h2</h2>
+            <h3>h3</h3>
+            <h4>h4</h4>
+            <h5>h5</h5>
+            <h6>h6</h6>
+        
+            <!-- Alerts -->
+            <div class="alert--normal">
+              <div class="alert-title">Alert Title</div>
+              This is a normal alert!
+            </div>
+        
+            <div class="alert--warning">
+             This a warning alert!
+            </div>
+        
+            <div class="alert--success">
+             Now this is what i'am talking about!
+            </div>
+        
+            <div class="alert--info">
+             Now this is what i'am talking about!
+            </div>
+               
+            <div class="alert--grey">
+             Now this is what i'am talking about!
+            </div>
+        
+            <div class="alert--dark">
+             Now this is what i'am talking about!
+            </div>
+        
+            <!-- Grid System -->
+            <div class="row text-white">
+                <div class="col-sm-1 bg-grey">1</div>
+                <div class="col-sm-1 bg-grey">2</div>
+                <div class="col-sm-1 bg-grey">3</div>
+            </div>
+            
+            <!-- Buttons -->
+            <button type="button" class="button--blue">Blue Button</button>
+            <button type="button" class="button--red">Red Button</button>
+            <button type="button" class="button--green">Green Button</button>
+            <button type="button" class="button--yellow">Yellow Button</button>
+            <button type="button" class="button--grey">Grey Button</button>
+            <button type="button" class="button--black">Black Button</button>
+        
+            <!-- Buttons Outline -->
+            <button type="button" class="button--blue--outline">Blue Button</button>
+            <button type="button" class="button--red--outline">Red Button</button>
+            <button type="button" class="button--green--outline">Green Button</button>
+            <button type="button" class="button--yellow--outline">Yellow Button</button>
+            <button type="button" class="button--grey--outline">Grey Button</button>
+            <button type="button" class="button--black--outline">Black Button</button>
+        
+            <!-- Inputs & Form -->
+            <label for="exampleInput">Test Input</label>
+            <div class="form-control-group">
+                <span class="input-before-group">https://github.com/</span>
+                <input type="text" id="exampleInput" class="csse-form" placeholder="css-e" />
+                
+                <span class="input-after-group">/issues</span>
+            </div>
+        
+            <label for="exampleTextarea">Test Textarea</label>
+            <div class="form-control-group">
+                <span class="textarea-before-group">Hello there my name is</span>
+                <textarea type="text" id="exampleTextarea" class="csse-form" placeholder="Test Textarea"></textarea>
+            </div>
+            
+            <label for="exampleSelect">Test Select</label>
+            <div class="form-control-group">
+                <select multiple id="exampleSelect" class="csse-form">
+                <option>Option1</option>
+                <option>Option2</option>
+                <option>Option3</option>
+                <option>Option4</option>
+                <option>Option5</option>
+                <option>Option6</option>
+                <option>Option7</option>
+                <option>Option8</option>
+                <option>Option9</option>
+                <option>Option10</option>
+                </select>
+            </div>
+        
+            <!-- Breadcrumb -->
+            <nav class="breadcrumb">
+                <ul class="breadcrumb">
+                    <li class="breadcrumb-object"><a href="#">Home</a></li>
+                    <li class="breadcrumb-object"><a href="#">CSS Extended</a></li>
+                    <li class="breadcrumb-object active"><a href="#">Download</a></li>
+                </ul>
+            </nav>
+        
+            <!-- List Groups -->
+            <ul class="list-light">
+                <li class="list-object-action">Test</li>
+                <li class="list-object-action">Test</li>
+                <li class="list-object-action active">Test</li>
+            </ul>
+    
+</body>
+</html>
+```
+
+<h2>Normalize.css</h2>
+CSS Extended uses Normalize.css to make "browsers render elements more consistently and in line with modern standards".
+All credits for Normalize.css goes to https://github.com/necolas/normalize.css/.
