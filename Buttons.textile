@@ -3,10 +3,7 @@ To add a button, add the class "button--(color)" to a button element. To add a o
 
 <h3>Example Code Snippet</h3>
 ```html
-    <div class="alert--warning">
-     <div class="alert-title">Warning!</div>
-     This a warning alert!
-    </div>
+    <button type="button" class="button--blue--outline">Blue Button</button>
 ```
 
 <h3>Available Button Styles:</h3>
