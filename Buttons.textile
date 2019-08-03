@@ -1,6 +1,14 @@
 <h1>Buttons</h1>
 To add a button, add the class "button--(color)" to a button element. To add a outline, add --outline after color in the class.
 
+<h3>Example Code Snippet</h3>
+```html
+    <div class="alert--warning">
+     <div class="alert-title">Warning!</div>
+     This a warning alert!
+    </div>
+```
+
 <h3>Available Button Styles:</h3>
 <li>button--normal</li>
 <li>button--warning</li>
@@ -16,13 +24,15 @@ To add a button, add the class "button--(color)" to a button element. To add a o
 <img src="https://emildeveloping.com/screenshots/noncounterfeit-nonperversive-outdoors.png">
 
 <h2>Preview of all Buttons</h2>
-<img src="">
-<img src="">
-<img src="">
-<img src="">
-<img src="">
-<img src="">
-<img src="">
-<img src="">
-<img src="">
-<img src="">
+<img src="https://emildeveloping.com/screenshots/kreisler-lactated-alcandre%20%282%29.png">
+<img src="https://emildeveloping.com/screenshots/pleasing-analeptic-austemper%20%282%29.png">
+<img src="https://emildeveloping.com/screenshots/goosepimply-financial-flapdragon.png">
+<img src="https://emildeveloping.com/screenshots/landrace-martagon-mastoid.png">
+<img src="https://emildeveloping.com/screenshots/goosepimply-financial-flapdragon%20%282%29.png">
+<img src="https://emildeveloping.com/screenshots/misadjusted-balsa-barth.png">
+<img src="https://emildeveloping.com/screenshots/dorsiferous-rockwood-spotter.png">
+<img src="https://emildeveloping.com/screenshots/periodicalist-pharm-biometrician.png">
+<img src="https://emildeveloping.com/screenshots/wiz-praising-curvey.png">
+<img src="https://emildeveloping.com/screenshots/selenga-shunnable-spermatic.png">
+<img src="https://emildeveloping.com/screenshots/antakiya-arytenoid-aurora.png">
+<img src="https://emildeveloping.com/screenshots/wharfage-wolverhampton-wrasse%20%282%29.png">
