@@ -1,1 +1,1 @@
-dd
+Any questions? Ask our community on Discord: https://discord.gg/hEEjukP.
