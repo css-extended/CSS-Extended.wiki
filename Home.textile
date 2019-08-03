@@ -18,8 +18,8 @@ https://discord.gg/hEEjukP
 
 <h3>Get Started</h3>
 <li><a href="https://github.com/css-extended/CSS-Extended/wiki/Get-Started">Getting Started</a></li>
-<li><a href="#">Grid System</a></li>
-<li><a href="#">Helpers</a></li>
+<li><a href="https://github.com/css-extended/CSS-Extended/wiki/Grid-System">Grid System</a></li>
+<li><a href="https://github.com/css-extended/CSS-Extended/wiki/Helpers">Helpers</a></li>
 <li><a href="#">Alerts</a></li>
 <li><a href="#">Buttons</a></li>
 <li><a href="#">Form Groups</a></li>
