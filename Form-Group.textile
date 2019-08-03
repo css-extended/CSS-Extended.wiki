@@ -1,6 +1,6 @@
-A form needs the div "form-control-group" to work as usual. You can also add a label element, make sure the is before the "form-control-group" div. All inputs are aswell using the class "csse-form".
+A **form** needs the div "form-control-group" to work as usual. You can also add a **label** element, make sure the is before the "form-control-group" div. All **inputs** are aswell using the class "csse-form".
 
-To add a input/textarea addon, add a to the input with the class "input-before/after-group". To add a textarea addon to a textarea you do the same way. But you replace "input" with "textarea" in the class name. 
+To add a **input/textarea** addon, add a **div** to the input with the class "input-before/after-group". To add a **textarea** addon to a **textarea** you do the same way. But you replace "input" with "textarea" in the class name. 
 
 <h3>Example Code Snippet (Without Addon)</h3>
 <img src="https://emildeveloping.com/screenshots/freightless-galatine-gavelkind.png">
