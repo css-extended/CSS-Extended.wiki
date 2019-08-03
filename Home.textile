@@ -1,0 +1,23 @@
+<h1>CSS Extended</h1>
+
+<h3>What is CSS Extended?</h3>
+CSS Extended is a project started 27/07 where I wanted to create a CSS Framework to use for my upcoming websites.
+I was wondering, why not share this with the public? Because of the easy installation, good documentation and the whole easiness with using CSS Extended I decided to share it with the public when it's done.
+
+<h3>Who are the people behind CSS Extended?</h3>
+The creators of CSS Extended is Emil and Brunph.
+.. and we are searching for more people to join us, email us at info@cssextended.com.
+
+<h3>Where can I get help with CSS Extended?</h3>
+Our community members are very helpful. Talk to us via Discord: https://discord.gg/hEEjukP
+
+<h3>Get Started</h3>
+<li><a href="#">Installation</a></li>
+<li><a href="#">Grid System</a></li>
+<li><a href="#">Helpers</a></li>
+<li><a href="#">Alerts</a></li>
+<li><a href="#">Buttons</a></li>
+<li><a href="#">Form Groups</a></li>
+<li><a href="#">Breadcrumb</a></li>
+<li><a href="#">Navbar</a></li>
+<li><a href="#">List Groups</a></li>
